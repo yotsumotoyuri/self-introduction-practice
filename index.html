@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介 - あなたの名前</title>
+</head>
+<body>
+    <h1>自己紹介</h1>
+    <h2>プロフィール</h2>
+    <p>名前: 山田太郎</p>
+    <p>年齢: 25歳</p>
+    <p>出身地: 東京都</p>
+    <p>趣味: プログラミング、読書</p>
+    <h2>好きなもの</h2>
+    <ul>
+        <li>ラーメン</li>
+        <li>カレー</li>
+        <li>寿司</li>
+    </ul>
+    <h2>今年の目標</h2>
+    <ol>
+        <li>Laravelをマスターする</li>
+        <li>毎日コードを書く</li>
+        <li>ポートフォリオを作成する</li>
+    </ol>
+    <h2>リンク</h2>
+    <a href="https://www.google.com/search?q=%E3%82%B0%E3%83%BC%E3%82%B0%E3%83%AB&rlz=1C5CHFA_enJP1075JP1076&oq=%E3%82%B0%E3%83%BC%E3%82%B0%E3%83%AB&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg7Mg0IAhAAGIMBGLEDGIAEMgoIAxAAGLEDGIAEMg0IBBAAGIMBGLEDGIAEMgoIBRAAGLEDGIAEMgoIBhAAGLEDGIAEMgYIBxAFGEDSAQgyMDUwajBqN6gCCLACAfEFvwlfLlEz7k0&sourceid=chrome&ie=UTF-8" target="_blank">Google</a>
+    <h2>好きな風景</h2>
+    <img src="img/landscape.jpg" alt="好きな風景" width="400">
+    <h2>お問い合わせ</h2>
+    <form action="/submit" method="post">
+        <label style="display: block; padding-bottom: 5px;">お名前: <input type="text" name="name" required></label>
+        <label style="display: block; padding-bottom: 5px;">お問い合わせ種別:
+            <select name="type">
+                <option>--選択してください</option>
+                <option>一般的なお問い合わせ</option>
+                <option>ご意見・ご要望</option>
+            </select>
+        </label>
+        <label style="display: block; padding-bottom: 5px;">お問い合わせ内容
+            <textarea name="content" required rows="5" cols="40"></textarea>
+        </label>
+        <button type="submit">送信する</button>
+    </form>
+</body>
+</html>
